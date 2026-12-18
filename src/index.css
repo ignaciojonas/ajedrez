@@ -1,0 +1,57 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+  --bg: #f4f1ec;
+  --fg: #1d1d1f;
+  --card: #ffffff;
+  --border: #ddd6cc;
+  --muted: #6e6a64;
+  --btn: #f7f4ef;
+  --btn-hover: #ebe5dc;
+  --input: #ffffff;
+  --accent: #2f6fd6;
+  --tip-bg: #fff8e1;
+  --tip-border: #f0dc9a;
+  --sq-light: #f0d9b5;
+  --sq-dark: #b58863;
+}
+
+/* Night mode: chosen explicitly (data-theme="dark") or following the system when set to automatic. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #1b1a19;
+  --fg: #eceae6;
+  --card: #262523;
+  --border: #3a3835;
+  --muted: #9b968f;
+  --btn: #302e2b;
+  --btn-hover: #3b3935;
+  --input: #1f1e1c;
+  --tip-bg: #2e2a1f;
+  --tip-border: #5a4d2b;
+  --sq-light: #b8a58a;
+  --sq-dark: #7d6450;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #1b1a19;
+    --fg: #eceae6;
+    --card: #262523;
+    --border: #3a3835;
+    --muted: #9b968f;
+    --btn: #302e2b;
+    --btn-hover: #3b3935;
+    --input: #1f1e1c;
+    --tip-bg: #2e2a1f;
+    --tip-border: #5a4d2b;
+    --sq-light: #b8a58a;
+    --sq-dark: #7d6450;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+}

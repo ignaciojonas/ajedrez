@@ -1,0 +1,4 @@
+# The raw Lichess database (~311 MB) stays on this computer; only public/puzzles.json ships.
+data-raw
+node_modules
+dist
