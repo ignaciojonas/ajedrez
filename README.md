@@ -93,7 +93,12 @@ El script se queda con los problemas de nivel 400–3000 mejor valorados (popula
 
 ### Publicar
 
-Está publicada en Vercel como sitio estático (configuración en `vercel.json`):
+Está publicada en Vercel como sitio estático (configuración en `vercel.json`), conectada a este repo:
+
+- Cada push a `main` publica automáticamente la versión de producción.
+- Cada push a otra rama (o pull request) genera una versión de prueba con su propia URL.
+
+Para publicar a mano sin pasar por GitHub:
 
 ```bash
 npx vercel deploy --prod
