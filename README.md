@@ -4,6 +4,8 @@ App web para entrenar ajedrez: problemas tácticos, repertorio de aperturas con 
 
 **Úsala aquí:** https://ajedrez-three.vercel.app
 
+> La idea es de **Leandro Casella**. Esta app es una prueba de concepto que surgió de una charla que tuvimos.
+
 ## Qué tiene
 
 | Pestaña | Para qué sirve |
@@ -136,6 +138,7 @@ React 19 + TypeScript + Vite, [chess.js](https://github.com/jhlywa/chess.js) par
 
 ## Créditos y licencias
 
+- **Idea:** Leandro Casella. Este proyecto es una prueba de concepto de una charla que tuvimos.
 - **Problemas:** [base de problemas de Lichess](https://database.lichess.org/#puzzles), dominio público (CC0).
 - **Motor:** [Stockfish](https://stockfishchess.org) vía [Stockfish.js](https://github.com/nmrugg/stockfish.js), licencia GPL-3. El texto de la licencia está en `public/stockfish/Copying.txt` y el código fuente en esos repositorios.
 - **Partidas:** se leen de las APIs públicas de [Lichess](https://lichess.org/api) y [Chess.com](https://www.chess.com/news/view/published-data-api).

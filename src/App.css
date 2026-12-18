@@ -790,7 +790,7 @@ button.link {
 }
 .help-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
   gap: 16px;
 }
 .help-grid .card {
@@ -827,4 +827,18 @@ kbd {
   .tab {
     padding: 6px 12px;
   }
+}
+
+/* ---------- Credits footer ---------- */
+.credits {
+  margin-top: 32px;
+  padding: 12px 0 4px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.credits a,
+.help a {
+  color: var(--accent);
 }

@@ -144,6 +144,13 @@ export default function App() {
           onGo={go}
         />
       </div>
+
+      <footer className="credits">
+        Idea de <b>Leandro Casella</b> · Prueba de concepto surgida de una charla ·{' '}
+        <a href="https://github.com/ignaciojonas/ajedrez" target="_blank" rel="noreferrer">
+          Código en GitHub
+        </a>
+      </footer>
     </div>
   )
 }

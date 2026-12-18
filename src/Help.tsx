@@ -145,6 +145,27 @@ export default function Help({ theme, onTheme, tipsHidden, onShowTips, onGo }: P
           <p className="muted small">Automático sigue el modo claro u oscuro de tu dispositivo.</p>
           {tipsHidden && <button onClick={onShowTips}>Volver a mostrar los consejos</button>}
         </section>
+
+        <section className="card">
+          <h3>🙌 Créditos</h3>
+          <ul>
+            <li>
+              <b>Idea:</b> Leandro Casella. Esta app es una prueba de concepto que surgió de una charla que tuvimos.
+            </li>
+            <li>
+              <b>Problemas:</b> base de problemas de Lichess (dominio público).
+            </li>
+            <li>
+              <b>Motor:</b> Stockfish, vía Stockfish.js (licencia GPL-3).
+            </li>
+            <li>
+              <b>Código:</b>{' '}
+              <a href="https://github.com/ignaciojonas/ajedrez" target="_blank" rel="noreferrer">
+                github.com/ignaciojonas/ajedrez
+              </a>
+            </li>
+          </ul>
+        </section>
       </div>
     </main>
   )
